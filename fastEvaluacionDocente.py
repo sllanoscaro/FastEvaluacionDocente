@@ -25,7 +25,6 @@ def validar_licencia(token_ingresado):
 
 def iniciar_sesion_ufro(usuario, contrasena):
     chrome_options = Options()
-    # chrome_options.add_argument('--headless')  # Descomenta para modo sin interfaz gráfica
     chrome_options.add_argument('--no-sandbox')
     chrome_options.add_argument('--disable-dev-shm-usage')
     chrome_options.add_argument('--start-maximized')
@@ -109,7 +108,7 @@ def evaluar(driver, usuario, contrasena):
                 filas_no_evaluadas = filtrar_asignaturas_no_evaluadas(filas)
 
                 if not filas_no_evaluadas:
-                    imprimir_separador("✓ ¡Todas las asignaturas han sido evaluadas!")
+                    imprimir_separador("¡Todas las asignaturas han sido evaluadas!")
                     break
 
                 imprimir_separador("ASIGNATURAS DISPONIBLES PARA EVALUAR")
@@ -131,7 +130,7 @@ def evaluar(driver, usuario, contrasena):
                     return False
 
                 if not eleccion.isdigit() or int(eleccion) < 1 or int(eleccion) > len(filas_no_evaluadas):
-                    print("❌ Elección inválida. Intenta de nuevo.")
+                    print("Elección inválida. Intenta de nuevo.")
                     continue
 
                 filas_no_evaluadas_refresh = obtener_tabla_y_filtrar(driver)
@@ -142,7 +141,7 @@ def evaluar(driver, usuario, contrasena):
 
                 info = extraer_info_asignatura(celdas)
 
-                print(f"\n✓ Seleccionaste: {info['codigo']} - {info['nombre']}")
+                print(f"\nSeleccionaste: {info['codigo']} - {info['nombre']}")
                 print(f"  Docente: {info['docente']}")
 
                 try:
@@ -156,15 +155,15 @@ def evaluar(driver, usuario, contrasena):
                     driver.execute_script("MenuN(24,'https://intranet.ufro.cl/alumno/ev_doce.php',3,'N',1)")
                     time.sleep(2)
 
-                    print("✓ Listado actualizado\n")
+                    print("Listado actualizado\n")
 
                 except Exception as e:
-                    print(f"❌ Error al acceder a la evaluación: {str(e)}")
+                    print(f"Error al acceder a la evaluación: {str(e)}")
                     continue
 
             return True
         else:
-            print(f"❌ No se pudo acceder a la página de evaluación. URL: {current_url}")
+            print(f"No se pudo acceder a la página de evaluación. URL: {current_url}")
             return False
 
     except Exception as e:
@@ -201,23 +200,23 @@ def llenar_formulario_evaluacion(driver, usuario, contrasena):
         opcion = input("\nSelecciona una opción (1-3): ")
         if opcion in ["1", "2", "3"]:
             break
-        print("❌ Opción inválida. Intenta de nuevo.")
+        print("Opción inválida. Intenta de nuevo.")
 
     if opcion == "1":
         valor_preguntas_1_23 = "5"
         valor_pregunta_24 = "5"
         valor_pregunta_25 = "5"
-        print("\n✓ Evaluando con calificaciones positivas...")
+        print("\nEvaluando con calificaciones positivas...")
     elif opcion == "2":
         valor_preguntas_1_23 = "1"
         valor_pregunta_24 = "1"
         valor_pregunta_25 = "1"
-        print("\n✓ Evaluando con calificaciones negativas...")
+        print("\nEvaluando con calificaciones negativas...")
     else:  # opcion == "3"
         valor_preguntas_1_23 = "3"
         valor_pregunta_24 = "3"
         valor_pregunta_25 = "3"
-        print("\n✓ Evaluando con calificaciones neutras...")
+        print("\nEvaluando con calificaciones neutras...")
 
     try:
         time.sleep(1)
@@ -234,7 +233,7 @@ def llenar_formulario_evaluacion(driver, usuario, contrasena):
         """)
 
         if not form_id:
-            print("❌ No se pudo detectar el ID del formulario")
+            print("No se pudo detectar el ID del formulario")
             return False
 
         for i in range(1, 24):
@@ -308,14 +307,14 @@ def llenar_formulario_evaluacion(driver, usuario, contrasena):
             print("Enviando evaluación...")
             driver.execute_script("Grabar();")
             time.sleep(3)
-            print("✓ Evaluación enviada!")
+            print("Evaluación enviada!")
             return True
         else:
             print("Evaluación NO enviada. Puedes editarla manualmente o cancelar.")
             return False
 
     except Exception as e:
-        print(f"❌ Error al llenar el formulario: {str(e)}")
+        print(f"Error al llenar el formulario: {str(e)}")
         return False
 
 
