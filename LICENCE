@@ -1,0 +1,117 @@
+LICENCIA DE SOFTWARE CON RESTRICCIÓN DE USO
+===========================================
+
+Copyright (c) 2025 Sebastian LL
+
+TÉRMINOS Y CONDICIONES DE USO
+
+1. CONCESIÓN DE LICENCIA
+
+   Este software y su código fuente están disponibles públicamente para:
+   
+   a) INSPECCIÓN Y AUDITORÍA: Cualquier persona puede revisar, examinar y 
+      auditar el código fuente para verificar su seguridad, funcionalidad 
+      y ausencia de prácticas maliciosas.
+   
+   b) APRENDIZAJE: El código puede ser estudiado con fines educativos.
+   
+   c) USO AUTORIZADO: El software solo puede ser EJECUTADO por personas 
+      que hayan obtenido una licencia de uso válida del autor.
+
+2. RESTRICCIONES
+
+   SIN una licencia de uso válida, está PROHIBIDO:
+   
+   a) Ejecutar el software
+   b) Distribuir copias ejecutables del software
+   c) Modificar el código para eliminar o eludir el sistema de validación
+   d) Crear trabajos derivados para uso comercial o personal
+   e) Sublicenciar o transferir licencias a terceros
+   f) Usar el software en entornos de producción
+
+3. TRANSPARENCIA
+
+   El código está disponible públicamente para demostrar:
+   
+   - No se almacenan credenciales de usuario
+   - No hay conexiones no autorizadas a servidores externos
+   - No se recopilan datos personales sin consentimiento
+   - Todas las operaciones son visibles y auditables
+
+4. OBTENCIÓN DE LICENCIA
+
+   Para obtener una licencia de uso válida:
+   
+   - Contactar al autor a través de los medios especificados en README.md
+   - Se proporcionará un token único personal e intransferible
+   - La licencia es válida solo para el titular designado
+   - El uso no autorizado constituye una violación de esta licencia
+
+5. GARANTÍAS
+
+   ESTE SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO,
+   EXPRESA O IMPLÍCITA, INCLUYENDO PERO NO LIMITADO A GARANTÍAS DE
+   COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN.
+
+   EN NINGÚN CASO EL AUTOR O LOS TITULARES DE LOS DERECHOS DE AUTOR SERÁN
+   RESPONSABLES DE CUALQUIER RECLAMO, DAÑO U OTRA RESPONSABILIDAD, YA SEA
+   EN UNA ACCIÓN DE CONTRATO, AGRAVIO O DE OTRO MODO, QUE SURJA DE, FUERA
+   DE O EN CONEXIÓN CON EL SOFTWARE O EL USO U OTROS TRATOS EN EL SOFTWARE.
+
+6. RESPONSABILIDAD DEL USUARIO
+
+   El usuario es el único responsable de:
+   
+   - Cumplir con las políticas de uso de la Universidad de La Frontera
+   - El uso ético y apropiado del software
+   - La seguridad de sus credenciales personales
+   - Las consecuencias de las acciones realizadas con el software
+
+7. VIOLACIÓN DE LICENCIA
+
+   El incumplimiento de estos términos resultará en:
+   
+   - Revocación inmediata de la licencia de uso
+   - Posibles acciones legales según las leyes aplicables
+   - Prohibición permanente de uso futuro
+
+8. MODIFICACIONES
+
+   El autor se reserva el derecho de modificar estos términos en cualquier
+   momento. Los usuarios existentes serán notificados de cambios significativos.
+
+9. JURISDICCIÓN
+
+   Esta licencia se rige por las leyes de Chile. Cualquier disputa será
+   resuelta en los tribunales competentes de La Araucanía, Chile.
+
+10. CONTACTO
+
+    Para preguntas sobre esta licencia o para obtener una licencia de uso:
+    
+    - Revisar el archivo README.md para información de contacto
+    - Email: [A especificar en README.md]
+    - GitHub: [A especificar en README.md]
+
+---
+
+RECONOCIMIENTO
+
+Al usar este software (previa obtención de licencia válida), el usuario
+reconoce haber leído, comprendido y aceptado estos términos y condiciones.
+
+---
+
+NOTA SOBRE CÓDIGO ABIERTO VS USO ABIERTO
+
+Este proyecto adopta un modelo "Source Available" (código visible) pero NO
+es "Open Source" en el sentido tradicional. El código es visible para
+transparencia y confianza, pero el uso está restringido por licencia.
+
+Esta es una práctica legítima utilizada por muchas empresas de software
+(ej: MongoDB, Redis, Elastic) que valoran la transparencia sin sacrificar
+la sostenibilidad del proyecto.
+
+---
+
+Última actualización: 10 de Noviembre de 2025
